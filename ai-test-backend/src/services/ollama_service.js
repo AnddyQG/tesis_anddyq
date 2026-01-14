@@ -1,0 +1,11 @@
+import axios from 'axios';
+
+export const generateWithOllama = async (prompt) => {
+  const response = await axios.post('http://localhost:11434/api/generate', {
+    model: 'llama3',
+    prompt: prompt,
+    stream: false
+  });
+
+  return response.data.response;
+};
