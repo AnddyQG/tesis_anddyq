@@ -2,9 +2,7 @@ import mongoose from 'mongoose';
 
 const { Schema } = mongoose;
 
-/**
- * Subdocumento por respuesta del alumno.
- */
+
 const respuestaSchema = new Schema({
   preguntaId: { type: Schema.Types.ObjectId, ref: 'Question', required: true },
 

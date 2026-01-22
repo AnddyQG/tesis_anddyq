@@ -123,7 +123,7 @@ function AsignarExamenPage() {
   );
 }
 
-// 🔹 Selects estilizados
+
 const selectStyle = {
   marginTop: '0.5rem',
   padding: '0.75rem',

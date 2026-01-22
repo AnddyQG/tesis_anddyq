@@ -86,7 +86,7 @@ function HistorialResultadosPage() {
                   const enunciado = r?.preguntaId?.enunciado || '(enunciado no disponible)';
                   const tipo = r?.tipo || r?.preguntaId?.tipo || 'abierta';
 
-                  // Qué mostrar como "tu respuesta"
+                  // " respuesta"
                   let tuRespuesta = '';
                   if (tipo === 'opcion') {
                     tuRespuesta = r?.respuestaSeleccionada ? r.respuestaSeleccionada : '—';

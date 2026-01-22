@@ -3,6 +3,6 @@ import { getAllUsers } from '../controllers/user_controller.js';
 
 const router = express.Router();
 
-router.get('/', getAllUsers); // ✅ Esta es la ruta que necesitas
+router.get('/', getAllUsers); 
 
 export default router;

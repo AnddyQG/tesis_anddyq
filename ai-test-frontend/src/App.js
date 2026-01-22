@@ -60,7 +60,7 @@ function App() {
         element={<PrivateRoute allowedRole="profesor"><VerExamenesPage /></PrivateRoute>}
       />
 
-      {/* NUEVAS RUTAS PROFESOR: ver entregas y revisar/corregir */}
+      {/* NUEVAS RUTAS PROFESOR */}
       <Route
         path="/examenes/:examenId/entregas"
         element={<PrivateRoute allowedRole="profesor"><EntregasExamenPage /></PrivateRoute>}

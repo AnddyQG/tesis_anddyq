@@ -24,7 +24,13 @@ function GeneradorPage() {
     })();
 
     try {
-      const res = await axios.post(endpoint, { topic, level, count });
+      
+      const res = await axios.post(endpoint,
+         { topic,
+           level,
+            count 
+          });
+
       setQuestions(res.data.questions || res.data?.data || []);
     } catch (error) {
       console.error('Error generando preguntas:', error);
